@@ -1,0 +1,70 @@
+@font-face {
+  font-family: 'Kaeru';
+  src: url('fonts/kaerukaeru-Regular.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gulax';
+  src: url('fonts/Gulax-Regular.otf') format('opentype');
+}
+
+body {
+  margin: 0;
+  background: #fffaf0 url("images/background01.png") center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.frame {
+  border-style: solid;
+  border-width: 28px;
+  border-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAYAAAAcaxDBAAADTUlEQVR4AeyaQW5jMQxDM3P/O3fsIguTNkzLUtIUQ8BpQ0ui9F8CoYv+fTweXx/+auPByc4LZk0ov5YCZ5vfgUK2RY6Ageb4TdUGOiHJXayA/mmW46vJ7RlzX/Gem2d7RP14Z3J/8FsBhQSLGAEDjfGS2QYqEcUSOlDeCbwzlCPnR7Xy57jyz+ZzPWvuD/EOFC4scgQMNMdvqjbQCUnuogPlncA7lbXqyPlKc/+sf7Se86PzQH0HChcWOQIGmuM3VRvohCR3cQM0uxN5R7Efx6OaiSh/zlea/SD/BigYWCABA0UeaWWgaYRo0IFud0JL5x3WruCoOCQ3ofpF45zP87BuI8DhOPtBshIdqMpxPEDAQAOwTlIN9IRSIKcD5R2iyjn/ZOcozzHO/mOsv1dxnieqe4/rVwd6XezCmYCBzkxSNwaawjcXnwBVO2h2zd2ofhzPdZv/tyvldwI01eB/KzbQ4k/cQH8AqPq7j+PVO674kSc7njf1PP6GTnxzFwaa4zdVG+iEJHfxDqC8k04nrspT/TnOOzU0xzuAhgb67ckGWvwJGugLgKqdoeI8Eu8kjv+0rp4P+PgbWvzxGqiBFhMotuvf0JfulOJ5K+xg5x0YKj4Q70APPJ1ySsBAT0kd5hnoIajTtBugsDNaI7WTVLxZlJ2V0Vv73wBdDe27JwEDfYKo+mWgVSSfPidA1c7k+NP6Y3/xvGrHqjg86AlQKLDYEzDQPZ9w1EDDyPYFFUBDO2Y/zneUd5zS30WFP1L9KoAWPsvvtzLQ4s/QQD8QqNo5Ks6PpHayirOf0jxf1B/y/Q1VuINxAw0CU+kGqggF4zdAozsHdkybjzX7sW4lcLJxMGuC52lXcFQc5rkBCt0skICBIo+0MtA0QjRYAYWdgOlHineO8uP8qGZ/ruehOc71rLl+q1dAtwUO7gkY6J5POGqgYWT7ghugvIO4Q3QHcT5r9mfN83C90uzHelU/3kH/G6Dc0HogYKADjIq3BlpBcfBYAYWdMOSevuV61uzDcdacrzTXR3XUf9ynXyugytDxDQED3cC5CRnoDbVNzQoo7IRWyzuI46xbCRyORzWYNRGtj+a3FtvDfpC8AgoJFjECBhrjJbMNVCKKJfwDAAD//8oA6tkAAAAGSURBVAMAa4mwcABh5OcAAAAASUVORK5CYII=') 28 /  28px / 0 round;
+  width: 75%;
+  max-width: 700px;
+  background: #ffffff;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+  font-family: 'Kaeru', serif;
+  font-size: 2.5rem;
+  text-shadow: 0 -1px 4px #FFF, 0 -2px 10px #ff0, 0 -10px 20px #ff8000, 0 -18px 40px #F00;
+  color: #009737;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-family: 'Gulax', sans-serif;
+  font-size: 1rem;
+  color: transparent;
+  background: #FFFFFF;
+text-shadow: -4px 4px rgba(179,179,179,.4), -3px 3px rgba(153,153,153,.2), -2px 2px rgba(179,179,179,.2), -1px 1px rgba(179,179,179,.2), 0px 0px rgba(128,128,128,.5), 1px -1px rgba(77,77,77,.6), 2px -2px rgba(77,77,77,.7), 3px -3px rgba(82,82,82,.8), 4px -4px rgba(77,77,77,.9), 5px -5px rgba(77,77,77,1);
+}
+
+button {
+  -webkit-box-shadow: 0px 20px 0px -10px #FFFFFF, 0px -20px 0px -10px #FFFFFF, 20px 0px 0px -10px #FFFFFF, -20px 0px 0px -10px #FFFFFF, 0px 0px 0px 10px #FF0000, 5px 5px 15px 5px rgba(0,0,0,0); 
+  box-shadow: 0px 20px 0px -10px #FFFFFF, 0px -20px 0px -10px #FFFFFF, 20px 0px 0px -10px #FFFFFF, -20px 0px 0px -10px #FFFFFF, 0px 0px 0px 10px #FF0000, 5px 5px 15px 5px rgba(0,0,0,0);
+  background: #FFFFFF;
+  }
+  body#tinymce {
+  background: #FFFFFF
+}
+
+button:hover {
+  background: #a5432a;
+  transform: scale(1.05);
+}
+
+#pattern-area {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  margin-top: 25px;
+  background: #faf3e0;
+  overflow: hidden;
+  border-radius: 8px;
+}
